@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+	    <meta charset="UTF-8">
+	    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+	    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+	    <title>Homepage</title>
+		<link href="style.css" rel="stylesheet">
+	</head>
+	
+	<body>
+	<div class="Main-content-area">
+		
+		<!-- Header -->
+		<header>
+			<nav class="nav">
+				<a href="index.html">LOGO</a>
+				
+				<span class="Nav-links">
+					<a href="./">Home</a>
+					<a href="pages/about/">About</a>
+				</span>
+			</nav>
+		</header>
+		
+		<main>
+			<section class="Hero-section">
+				<h1>Piah's first attempt at coding a webpage</h1>
+				<img src="./assets/images/purplegirl.jpg" alt="Purple girl">
+			</section>
+			
+		
+		<section class="Article-section">
+			<!--Ordered list in HTML -->
+			<div class="Grid-cell">
+				<h3> About me </h3>
+				<ol>
+					<li>I love Pink</li>
+					<li>I love interior design</li>
+					<li>I want to own a school someday</li>
+				</ol>
+			</div>
+			
+			<!--Unordered list in HTML -->
+			<div class="Grid-cell">
+				<h3> Why I want to learn frontend </h3>
+				<ul>
+					<li>I want to be a better product designer</li>
+					<li>I want to exercise my analytical/ logical mind</li>
+					<li>I can learn it, so I want to </li>
+				</ul>
+			</div>
+		</section>
+		
+		
+		<!--Send me a message -->
+		<section id="Newsletter">
+			<h4>Send me a message</h4>
+			<form>
+				<label for="username">
+					<span class="Field-label"> Your name or nickname: </span>
+					<input id="username" type="text" name="username" value="Piah">
+				</label>
+				
+				
+				<label for="message">
+					<span class="Field-label"> Your message: </span>
+				<textarea id="message" name="message" rows="4" cols="40"></textarea>
+				</label>
+				
+				<input type="submit" value="Send message">
+			</form>
+		</section>
+		</main>
+	</div>
+	</body>
+</html>
